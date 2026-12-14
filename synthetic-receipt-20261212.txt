@@ -1,0 +1,24 @@
+Spellbook synthetic Windows slice v1
+Test scope: mocked clipboard writer, local NewBook only
+PowerShell version: 5.1.22621.2506
+Source SHA-256:
+BB2CAA87C15F4FEC78D28A01059101AC0542EB952E5584BBCBDD98AB2BADF9C3  Spellbook.psm1
+201E0017A970F4F9DDADA6BCBC613D3A897014BA3CA17B33E17D24EC4EA740BE  Spellbook.Tests.ps1
+D937A9FD085DB095AE47C29406FB1967CA436E39412AEC48CF49254492D5533F  README.md
+PASS: Default is evidence, not executable
+PASS: Explicit command has PowerShell shell
+PASS: Stable receipt digest
+PASS: Same text with different kind differs
+PASS: Blank refused
+PASS: Multiline command refused
+PASS: Syntax error refused
+PASS: Terminal escape refused
+PASS: Oversized entry refused
+PASS: Evidence cannot be copied as command
+PASS: Tampered content refused
+PASS: Capture and WhatIf do not write clipboard
+PASS: Explicit command copy stays literal; never executed
+PASS: Multiline evidence preserved exactly
+PASS: Exactly two explicit mock writes occurred
+PASS: Copy receipt matches captured digest
+RESULT: 16/16 passed; native clipboard untouched; no captured text executed.

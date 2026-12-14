@@ -1,0 +1,13 @@
+Spellbook live clipboard verification — 2026-12-12
+Device: NewBook_11 / Windows PowerShell
+Synthetic checks previously passed twice: 16/16
+Live evidence marker: PASS; receipt abbc2421d700e70dee39b896d7f4d94ec5930b68647b2bb03a8c6f53f36d7276
+Live command literal roundtrip: PASS
+Independent Windows Forms clipboard read: PASS
+Live multiline evidence roundtrip: PASS; receipt 0a5b26d443aa79452a8249fa29839222ae5ef70f469115bf54f14ae1e50e33c5
+First independent read attempt failed due to child PowerShell quoting; corrected with EncodedCommand and reran successfully.
+No captured command executed; prior clipboard contents not read; clipboard replaced with harmless synthetic evidence.
+Upstream candidate: https://github.com/microsoft/PowerToys/issues/51173
+Related Windows Terminal selection work: https://github.com/microsoft/terminal/issues/20727
+PowerToys Advanced Paste CLI already exists: https://github.com/microsoft/PowerToys/blob/main/doc/devdocs/modules/advancedpaste.md
+No upstream post or repository changes performed.

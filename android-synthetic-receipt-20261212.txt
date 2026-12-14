@@ -1,0 +1,13 @@
+Spellbook Android contract fixture — 2026-12-12
+Source: android-contract-fixture.py
+SHA256: ED04FF6C7D83AB3F1972B5FAF22D89117B4E9B844A2C175A3C119F5B9A57DE1B
+Result: 14/14 local Linux and 14/14 NewBook WSL Ubuntu.
+Mocked byte transport only. Not Android execution; no clipboard access or captured commands executed.
+Termux already accepts clipboard input over stdin:
+https://github.com/termux/termux-api-package/blob/master/scripts/termux-clipboard-set.in
+HeliBoard snippets issue (contributor needed): https://github.com/HeliBorg/HeliBoard/issues/2529
+HeliBoard requires human-written comments, no AI-generated PRs/issues: https://github.com/HeliBorg/HeliBoard/blob/main/AI_USAGE.md
+Termux toolbar paste issue #5309: maintainer requests waiting for Activity rewrite before implementation:
+https://github.com/termux/termux-app/issues/5309#issuecomment-5735112520
+No upstream publication, app installation, new package or spending.
+Next gate: foreground Android device roundtrip (Termux already installed with clipboard support), separately from any upstream contribution. Honor Android privacy limits.
